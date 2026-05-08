@@ -1,0 +1,49 @@
+# --- Activity 1: Remove Duplicates ---
+
+numbers = [1, 2, 2, 3, 4, 4, 5]
+# Convert to set to remove duplicates and print
+unique_numbers = set(numbers)
+print("Activity 1 - Unique values:", unique_numbers)
+
+
+# --- Activity 2: Add and Remove ---
+
+fruits = {"apple", "banana"}
+
+# Add "orange"
+fruits.add("orange")
+
+# Remove "banana"
+fruits.remove("banana")
+
+print("Activity 2 - Updated fruits:", fruits)
+
+
+# --- Activity 3: Set Operations ---
+
+A = {1, 2, 3}
+B = {3, 4, 5}
+
+# Find union (all elements from both sets)
+union_result = A.union(B)
+
+# Find intersection (all elements present in both)
+intersection_result = A.intersection(B)
+
+print("Activity 3 - Union:", union_result)
+print("Activity 3 - Intersection:", intersection_result)
+
+
+# --- Activity 4: Challenge: Common Students ---
+
+classA = {"John", "Ana", "Mark"}
+classB = {"Anna", "Mark", "Lia"}
+
+# Find students in both classes (intersection)
+common_students = classA.intersection(classB)
+
+# Find all students (union)
+all_students = classA.union(classB)
+
+print("Activity 4 - Common Students:", common_students)
+print("Activity 4 - All Students:", all_students)
